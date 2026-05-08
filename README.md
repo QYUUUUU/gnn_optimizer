@@ -59,5 +59,5 @@ By removing the need for objective evaluations $f(x)$, the implementation achiev
 
 ## 🔗 References
 
-* [1] Gratton, S., Kopaničáková, A., & Toint, P. L. (2023). *Multilevel objective-function-free optimization with an application to neural networks training*. [DOI: 10.1137/22M1514339](https://epubs.siam.org/doi/10.1137/22M1514339)
+* [1] Gratton, S., Kopaničáková, A., & Toint, P. L. (2023). *Multilevel objective-function-free optimization with an application to neural networks training*. [2302.07049](https://arxiv.org/abs/2302.07049)
 * [2] Gratton, S., Kopaničáková, A., & Toint, P. L. (2025). *Recursive bound-constrained adagrad with applications to multilevel and domain decomposition minimization*. [arXiv:2507.11513](https://arxiv.org/abs/2507.11513)
